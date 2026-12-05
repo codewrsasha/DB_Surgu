@@ -1,6 +1,4 @@
--- Active: 1789046660833@@127.0.0.1@5432@kicksharing
 CREATE DATABASE kicksharing;
-
 CREATE TYPE RENTAL_STATUSES as ENUM ('Свободен','Забронирован','Занят');
 CREATE TYPE PAYMENT_METHODS as ENUM('СБП','QR','Списание с баланса приложения');
 CREATE TYPE PAYMENT_STATUSES as ENUM('Ожидание оплаты','Списание средств','Оплата проведена');
@@ -116,3 +114,4 @@ INSERT INTO repairs(fk_scooter_serial_number, master_name, description, repair_d
     (4, 'Кузнецов К.К.', 'Ремонт двигателя', '2025-10-20'),
     (1, 'Иванов И.И.', 'Регулировка руля', '2025-11-05'),
     (2, 'Петров П.П.', 'Замена тормозных колодок', '2025-12-01');
+
